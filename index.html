@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-wrapper">
+  <div class="todo-card">
+
+    <!-- Header -->
+    <!-- Header -->
+<div class="todo-header">
+  <div class="header-center">
+    <h1 class="title">📝 Todo App</h1>
+    <p class="subtitle">Organize your day, one task at a time</p>
+  </div>
+  <button id="themeToggle">🌙</button>
+</div>
+
+
+    <!-- Form -->
+    <div class="todo-form-section">
+      <form id="taskForm">
+        <div class="input-group">
+          <input type="text" id="taskInput" placeholder="Enter todo..." required>
+          <button type="submit" id="taskSubmit">Add</button>
+        </div>
+        <p class="form-note" id="formNote">Add a new task to your list</p>
+      </form>
+    </div>
+
+    <!-- Stats -->
+    <div class="todo-stats-section">
+      <div class="stats">
+        <div class="stat-item">
+          <span class="stat-value" id="totalTasks">0</span>
+          <span class="stat-label">Total Tasks</span>
+        </div>
+        <button class="btn-clear" id="clearAllBtn">Clear All</button>
+      </div>
+    </div>
+
+    <!-- List -->
+    <div class="todo-list-section">
+      <h2>Tasks</h2>
+      <div id="taskContainer" class="task-list"></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="deleteModal">
+  <div class="modal-content">
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn-secondary" id="cancelDeleteBtn">Cancel</button>
+      <button class="btn-danger" id="confirmDeleteBtn">Delete</button>
+    </div>
+  </div>
+</div>
+
+<script src="./main .mjs"></script>
+</body>
+</html>
